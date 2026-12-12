@@ -1,10 +1,10 @@
 __all__ = [
     "get_html_tag",
     "is_parsable",
-    "is_visible",
+    "is_scheme",
     "is_single",
     "is_single_only",
-    "is_scheme",
+    "is_visible",
 ]
 
 URI_SCHEMES: dict[str, bool]

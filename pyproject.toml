@@ -17,8 +17,8 @@ dynamic = [
 license = { text = "MIT" }
 name = "mwparserfromhell-stubs"
 readme = "README.md"
-requires-python = ">=3.10"
-version = "0.7.2.250702"
+requires-python = ">=3.11"
+version = "0.7.3.dev0"
 
 [project.urls]
 repository = "https://github.com/JJMC89/mwparserfromhell-stubs"
@@ -55,7 +55,7 @@ mypy = "2.4.1"
 pyright = "1.1.414"
 
 [tool.poetry.group.stubtest.dependencies]
-mwparserfromhell = "0.7.2"
+mwparserfromhell = "0.7.3"
 
 
 [tool.pyright]
