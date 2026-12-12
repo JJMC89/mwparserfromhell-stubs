@@ -1,7 +1,7 @@
 from ..wikicode import Wikicode
 from .errors import ParserError as ParserError
 
-__all__ = ["use_c", "Parser", "ParserError"]
+__all__ = ["Parser", "ParserError", "use_c"]
 
 use_c: bool
 
